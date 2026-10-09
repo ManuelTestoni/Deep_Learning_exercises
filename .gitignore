@@ -188,3 +188,5 @@ LogReg/character-deaths.csv
 LogReg/character-predictions.csv
 LogReg/got.csv
 LogReg/got.zip
+MLP/data
+CNN/data
