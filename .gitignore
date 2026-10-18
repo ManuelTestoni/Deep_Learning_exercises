@@ -190,3 +190,7 @@ LogReg/got.csv
 LogReg/got.zip
 MLP/data
 CNN/data
+CNN/CCN_from_scratch/data
+
+# Model checkpoints (too large for GitHub)
+*.pt
