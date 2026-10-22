@@ -194,3 +194,5 @@ CNN/CCN_from_scratch/data
 
 # Model checkpoints (too large for GitHub)
 *.pt
+
+RNN/data
