@@ -196,3 +196,5 @@ CNN/CCN_from_scratch/data
 *.pt
 
 RNN/data
+
+Transformers/data
