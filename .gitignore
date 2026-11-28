@@ -200,3 +200,4 @@ RNN/data
 Transformers/data
 GNN/data
 VAE/data
+MAE/data
